@@ -26,12 +26,24 @@ st.set_page_config(
 # LOAD CSS
 # --------------------------------------------------
 
-css = Path("ui/styles/theme.css").read_text(encoding="utf-8")
+from pathlib import Path
 
-st.markdown(
-    f"<style>{css}</style>",
-    unsafe_allow_html=True
-)
+# Try to load CSS file (works on both local and cloud)
+try:
+    script_dir = Path(__file__).parent
+    css_path = script_dir / "ui" / "styles" / "theme.css"
+    css = css_path.read_text(encoding="utf-8")
+    st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+except FileNotFoundError:
+    # CSS file not found – run without styling (no error)
+    pass
+
+#css = Path("ui/styles/theme.css").read_text(encoding="utf-8")
+
+#st.markdown(
+#    f"<style>{css}</style>",
+#    unsafe_allow_html=True
+#)
 
 # --------------------------------------------------
 # AUTO REFRESH
