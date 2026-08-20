@@ -1,0 +1,136 @@
+/* ==========================================
+GENERAL
+========================================== */
+
+.stApp{
+    background:#131722;
+    color:white;
+}
+
+/* Remove Streamlit top spacing */
+
+.block-container{
+    padding-top:0.5rem !important;
+    padding-bottom:1rem !important;
+    padding-left:2rem !important;
+    padding-right:2rem !important;
+}
+
+/* Hide Streamlit Header */
+
+header[data-testid="stHeader"]{
+    display:none;
+}
+
+div[data-testid="stToolbar"]{
+    display:none;
+}
+
+div[data-testid="stDecoration"]{
+    display:none;
+}
+
+/* ==========================================
+HEADER
+========================================== */
+
+.scanner-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:0px;
+
+    margin-bottom:8px;
+
+}
+
+.header-title{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.header-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.live-dot{
+
+    color:#00C853;
+
+}
+
+.live-text{
+
+    color:white;
+
+}
+
+.time-text{
+
+    color:#B0BAC9;
+
+}
+
+.header-divider{
+
+    border:none;
+
+    border-top:1px solid #2A2E39;
+
+    margin-top:8px;
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+TABLES
+========================================== */
+
+[data-testid="stDataFrame"]{
+
+    border:1px solid #2A2E39;
+
+    border-radius:8px;
+
+}
+
+/* ==========================================
+MOMENTUM FILTER
+========================================== */
+
+div[data-testid="stSegmentedControl"]{
+    max-width:420px;
+    margin-bottom:20px;
+}
+
+div[data-testid="stSegmentedControl"] button{
+
+    height:42px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    border-radius:8px !important;
+
+}
